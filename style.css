@@ -1,0 +1,146 @@
+*{margin: 0; padding: 0; box-sizing: border-box;}/* Ancho del scroll */::-webkit-scrollbar {width: 8px;height: auto;}/*Parte fija Track */.modal-content::-webkit-scrollbar-track {background: #f0c1e1;border-radius: 10px;}/*Barra movible Thumb */.modal-content::-webkit-scrollbar-thumb {background: #b36c9e;border-radius: 5px;}
+
+body{
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  height: 100%;
+  overflow: hidden;
+}
+
+main{
+  background-color: #854882;
+  height: 100vh;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: 1.5fr 2.5fr 1.5fr;
+  grid-template-rows: 2fr 2.5fr 2fr;
+  gap: 10px 15px;
+}
+section.card{
+  background-color: #a06090;
+  border-radius: 5px;
+}
+h1, h2, h3{
+  text-align: center;
+  padding: 10px;
+}
+p{
+  padding: 0 10px 10px 10px;
+  text-align: justify;
+  line-height: 1.2;
+}
+section.sobreMi{
+  grid-column: 2 / span 1;
+  grid-row: 1 / span 2;
+}
+section.miFoto{
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  display: flex;
+}
+section.miFoto img{
+  width: 100%;
+  aspect-ratio: 437/530;
+  object-fit: cover;
+  border-radius: 5px;
+}
+section.proyectos{
+  grid-column: 1 / span 1;
+  grid-row: 2 / span 2;
+}
+
+section.lenguajes{
+  grid-column: 1 / span 1;
+  grid-row: 1 / span 1;
+}
+section.filaImg{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+article img.lenguaje{
+  width: 100%;
+  height: 11rem;
+  aspect-ratio: 1/1;
+}
+
+article img.herramientas{
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3/2;
+}
+section.contactos{
+  grid-column: 2 / span 1;
+  grid-row: 3 / span 1;
+}
+section.contactos img{
+  width: 9%;
+  aspect-ratio: 1/1;
+  margin: 10% 5% 0;
+}
+
+button.openModal {
+  background-color: #d592d0; /* Verde */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  position: relative;
+  float: right;
+  font-size: 16px;
+  margin: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+ /* Fondo oscuro detrás del modal */
+.modal {
+  display: none; /* Oculto por defecto */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.6); /* Fondo semitransparente */
+}
+
+/* Contenedor del contenido */
+.modal-content {
+  background-color: #d592d0;
+  margin: 4% auto; /* Centrado vertical */
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 60%;
+  max-height: 75vh;
+  overflow-y: auto;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease;
+}
+
+/* Botón de cerrar (la “X”) */
+.close {
+  color: #777777;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #000;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
