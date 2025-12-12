@@ -192,7 +192,7 @@ button.openModal {
     grid-column: 1 / span 1;
     grid-row: 4 / span 1;
   }
-  section.filaImg{
+  section.filaModalFuera{
     display: none;
   }
   section.herramientas{
